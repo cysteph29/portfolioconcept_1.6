@@ -61,24 +61,24 @@ export default function MocanPage() {
         </ol>
       </section>
       <ProjectSlide
-        title="Showcasing Indianapolis' Best Photographer"
-        description="A local legend, Chandu Prem Lal is a photographer with passion for capturing the city of Indianapolis, which was also my first 'home' in this country. This website is currently a WIP."
-        video="/work/playground/video-chandu.mov"
+        title="My Website for Chandu Prem Lal"
+        description="I’m building a website for Chandu Prem Lal, a photographer who captures Indianapolis, my first home in the US. It’s still a work in progress."
+        video="/work/playground/video-chandu-compressed.mp4"
         width={2556}
         height={1316}
         href="https://chandulal.vercel.app/"
       />
       <ProjectSlide
-        title="My Favorite Albums OAT"
-        description="As a musician and audio engineer, listening to albums has always been my default as opposed to individual songs."
+        title="My Favorite Albums of All Time"
+        description="I’m a musician and audio engineer, and I’ve always preferred listening to full albums over individual songs. I put together this site to share my favorites."
         video="/work/playground/albumshowcase.mp4"
         width={2938}
         height={1592}
         href="https://albumshowcase.vercel.app/"
       />
       <ProjectSlide
-        title="Marketing Design Showcase"
-        description="A simple collection of banners and other marketing material I designed for educational events for medical professionals"
+        title="My Marketing Design Work"
+        description="I designed these banners and marketing materials for educational events for medical professionals. I brought them together here as a collection of my work."
         video="/work/playground/cehp vid.mp4"
         width={1954}
         height={1060}
