@@ -198,6 +198,9 @@ export default function RootLayout({
         <Script id="portfolio-analytics" strategy="afterInteractive">
           {portfolioAnalyticsScript}
         </Script>
+        {process.env.NODE_ENV === "development" ? (
+          <script src="https://sitetuner.design/v1/sitetuner.js" data-project="z43cyl34mazf"></script>
+        ) : null}
       </body>
     </html>
   );

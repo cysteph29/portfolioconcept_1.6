@@ -1,0 +1,242 @@
+.presentation {
+  height: 100dvh;
+  overflow: clip;
+  background: var(--color-canvas);
+  color: var(--color-text-primary);
+  position: relative;
+}
+
+.slide {
+  height: 100%;
+  min-height: 0;
+  box-sizing: border-box;
+  display: flex;
+  align-items: flex-end;
+  padding: min(3.333vw, 5.926dvh);
+}
+
+.intro { width: 100%; }
+
+.slide.project {
+  display: grid;
+  grid-template-rows: minmax(0, 1fr) auto;
+  gap: min(24px, 3dvh);
+  align-items: stretch;
+  padding-bottom: 76px;
+}
+
+.projectVideo {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  object-fit: contain;
+  background: var(--color-pixel-fill);
+  border: 1px solid var(--color-summary-stroke);
+}
+
+.projectDetails {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 24px;
+  min-width: 0;
+}
+
+.projectTitle {
+  margin: 0 0 min(12px, 1.5dvh);
+  font-family: var(--font-mondwest);
+  font-size: min(4.167vw, 6dvh, 64px);
+  font-weight: 400;
+  line-height: 1.1;
+}
+
+.projectDescription {
+  margin: 0;
+  white-space: pre-line;
+  color: var(--color-text-muted);
+  font-size: min(1.667vw, 2.8dvh, 24px);
+  line-height: 1.4;
+}
+
+.projectCta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  min-height: 44px;
+  padding: 10px 24px;
+  border: 1px solid var(--color-text-primary);
+  border-radius: 4px;
+  background: var(--color-text-primary);
+  color: var(--color-canvas);
+  font-size: 16px;
+}
+.projectCta:hover { background: var(--color-accent-gold); }
+.projectCta:focus-visible { outline: 2px solid var(--color-accent-gold); outline-offset: 4px; }
+
+@media (max-width: 700px) {
+  .projectDetails { flex-direction: column; align-items: flex-start; gap: min(16px, 2dvh); }
+  .projectTitle { font-size: min(36px, 5dvh); }
+  .projectDescription { font-size: min(16px, 2.5dvh); }
+}
+
+.agenda {
+  display: grid;
+  grid-template-columns: 18.7% minmax(0, 1fr);
+  grid-template-rows: minmax(0, 1fr);
+  gap: 2.1vw;
+  align-items: stretch;
+  padding-bottom: max(72px, 3.333vw);
+}
+
+.agendaTitle {
+  align-self: end;
+  margin: 0;
+  font-family: var(--font-neuebit);
+  font-size: min(4.167vw, 7.4dvh, 80px);
+  font-weight: 700;
+  line-height: 1;
+}
+
+.agendaGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-rows: repeat(2, minmax(0, 1fr));
+  min-height: 0;
+  gap: clamp(8px, 0.833vw, 16px);
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.agendaCard {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: min(32px, 3dvh);
+  min-height: 0;
+  min-width: 0;
+  padding: clamp(20px, 2.083vw, 40px);
+  border: var(--border-width-hairline) solid var(--color-summary-stroke);
+  background-image: url("/assets/summary-pattern.svg");
+  background-position: top left;
+  background-repeat: repeat;
+  background-size: 85px 612px;
+  font-family: var(--font-neuebit);
+}
+
+.agendaNumber { font-size: min(4.167vw, 7.4dvh, 80px); line-height: 1; }
+.agendaLabel { font-size: min(3.333vw, 5.926dvh, 64px); line-height: 1; }
+
+.journeyList {
+  display: grid;
+  grid-template-rows: repeat(6, minmax(0, 1fr));
+  min-height: 0;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.journeyRow {
+  display: flex;
+  align-items: center;
+  gap: clamp(12px, 1.25vw, 24px);
+  min-width: 0;
+  min-height: 0;
+  padding-block: min(1vw, 1.5dvh);
+  font-family: var(--font-neuebit);
+  font-size: min(3.333vw, 5.926dvh, 64px);
+  line-height: 1;
+}
+
+.journeyRow:first-child { padding-top: 0; }
+.journeyRow:last-child { padding-bottom: 0; }
+.journeyRow + .journeyRow {
+  background-image: repeating-linear-gradient(to right, var(--color-summary-stroke) 0 10px, transparent 10px 20px);
+  background-size: 100% 1px;
+  background-repeat: no-repeat;
+}
+
+.journeyIcon {
+  display: grid;
+  place-items: center;
+  flex: 0 0 auto;
+  width: min(5vw, 8.889dvh, 96px);
+  max-height: 100%;
+  aspect-ratio: 1;
+  border: var(--border-width-hairline) solid var(--color-summary-stroke);
+  background: url("/assets/summary-pattern.svg") top left / 85px 612px repeat;
+}
+
+.journeyIcon img { width: 50%; height: 50%; object-fit: contain; }
+
+.portrait {
+  display: block;
+  width: min(6.458vw, 11.48dvh, 124px);
+  height: auto;
+  margin-bottom: 1.667vw;
+}
+
+.title {
+  font-family: var(--font-mondwest);
+  font-size: min(4.167vw, 7.4dvh, 80px);
+  font-weight: 400;
+  line-height: 1.1;
+  margin: 0 0 1.667vw;
+}
+
+.description {
+  font-family: var(--font-fraktion);
+  font-size: min(2.083vw, 3.704dvh, 40px);
+  line-height: 1.4;
+  color: var(--color-text-muted);
+  margin: 0;
+}
+
+.controls {
+  position: absolute;
+  right: 2rem;
+  bottom: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  color: var(--color-text-muted);
+}
+
+.controls button {
+  width: 44px;
+  height: 44px;
+  font-size: 22px;
+  cursor: pointer;
+  border: 1px solid var(--color-summary-stroke);
+  border-radius: 4px;
+}
+.controls button:disabled { opacity: 0.25; cursor: default; }
+.controls button:not(:disabled):hover { background: var(--color-summary-stroke); }
+.controls button:focus-visible { outline: 2px solid var(--color-accent-gold); outline-offset: 3px; }
+
+@media (max-width: 700px) {
+  .agenda { grid-template-columns: 1fr; grid-template-rows: auto minmax(0, 1fr); gap: min(24px, 3dvh); }
+  .agendaTitle { align-self: start; }
+  .agendaTitle, .agendaNumber { font-size: min(40px, 7dvh); }
+  .agendaLabel, .journeyRow { font-size: min(28px, 4.5dvh); }
+  .agendaCard { padding: min(16px, 2dvh); }
+  .slide { padding: min(24px, 3dvh) 24px 72px; }
+  .portrait { width: min(60px, 11dvh); margin-bottom: min(20px, 3dvh); }
+  .title { font-size: min(36px, 6dvh); margin-bottom: min(20px, 3dvh); }
+  .description { font-size: min(18px, 3dvh); }
+  .journeyIcon { width: min(48px, 8dvh); }
+  .desktopBreak { display: none; }
+  .controls { right: 24px; }
+}
+
+@media (max-width: 420px) {
+  .agendaGrid { grid-template-columns: 1fr; grid-template-rows: repeat(4, minmax(0, 1fr)); }
+  .agendaCard { flex-direction: row; align-items: center; justify-content: flex-start; }
+}
+
+@media (min-width: 701px) and (max-aspect-ratio: 4/3) {
+  .slide { padding-bottom: 88px; }
+}

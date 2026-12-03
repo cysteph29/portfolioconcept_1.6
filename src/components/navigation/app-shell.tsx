@@ -38,6 +38,14 @@ function scrollToLocationHash() {
 
 export function AppShell({ children }: { children: React.ReactNode }) {
   const pathname = usePathname();
+  if (pathname === "/mocan" || pathname.startsWith("/mocan/")) {
+    return <main>{children}</main>;
+  }
+  return <PortfolioShell>{children}</PortfolioShell>;
+}
+
+function PortfolioShell({ children }: { children: React.ReactNode }) {
+  const pathname = usePathname();
   const pixelTransition = usePagePixelTransition();
 
   useEffect(() => {
