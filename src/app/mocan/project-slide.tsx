@@ -4,19 +4,25 @@ type ProjectSlideProps = {
   title: string;
   description: string;
   video: string;
+  width: number;
+  height: number;
   poster?: string;
   href: string;
 };
 
-export function ProjectSlide({ title, description, video, poster, href }: ProjectSlideProps) {
+export function ProjectSlide({ title, description, video, width, height, poster, href }: ProjectSlideProps) {
   return (
     <section className={`${styles.slide} ${styles.project}`} aria-label={title}>
       <video
         className={styles.projectVideo}
         src={video}
+        width={width}
+        height={height}
         poster={poster}
         aria-label={`${title} preview`}
-        controls
+        disablePictureInPicture
+        disableRemotePlayback
+        tabIndex={-1}
         autoPlay
         muted
         loop

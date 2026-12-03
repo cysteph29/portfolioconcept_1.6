@@ -64,19 +64,25 @@ export default function MocanPage() {
         title="Showcasing Indianapolis' Best Photographer"
         description="A local legend, Chandu Prem Lal is a photographer with passion for capturing the city of Indianapolis, which was also my first 'home' in this country. This website is currently a WIP."
         video="/work/playground/video-chandu.mov"
-        href="/work/axway"
+        width={2556}
+        height={1316}
+        href="https://chandulal.vercel.app/"
       />
       <ProjectSlide
         title="My Favorite Albums OAT"
         description="As a musician and audio engineer, listening to albums has always been my default as opposed to individual songs."
         video="/work/playground/albumshowcase.mp4"
-        href="/work/axway"
+        width={2938}
+        height={1592}
+        href="https://albumshowcase.vercel.app/"
       />
       <ProjectSlide
         title="Marketing Design Showcase"
         description="A simple collection of banners and other marketing material I designed for educational events for medical professionals"
         video="/work/playground/cehp vid.mp4"
-        href="/work/axway"
+        width={1954}
+        height={1060}
+        href="https://cehp-gallery.vercel.app/"
       />
     </Presentation>
   );
